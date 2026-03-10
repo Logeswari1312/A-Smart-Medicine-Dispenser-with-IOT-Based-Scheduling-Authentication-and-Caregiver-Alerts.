@@ -1,0 +1,1 @@
+medimate is a smart medicine dispenser designed to improve madication management.It use us a node MCU interface for scheduling doses and a python processor to control dispensing through  arduino.Patients are verified using ESP32-CAM face recognition with IR/RFID backup. the system monitors pill levels and send alerts to caregivers for missed doses or low stock.
